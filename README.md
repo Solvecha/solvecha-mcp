@@ -171,7 +171,18 @@ Use the solvecha tools. First call get_account_status. Then solve the text captc
 https://solvecha.com/site/static/sample-text-captcha-2.png and tell me the text.
 ```
 
-The agent calls `get_account_status`, then `solve_text_captcha` with that address as `image`. The sample picture shows `K4gRd`.
+![Sample text captcha](https://solvecha.com/site/static/sample-text-captcha-2.png)
+
+This is a real run in Claude Code (24 December 2026, shortened). It took about 10 seconds in total:
+
+```text
+> get_account_status {}
+  {"status": "Active", ...}
+> solve_text_captcha {"image": "https://solvecha.com/site/static/sample-text-captcha-2.png"}
+  {"text": "K4gRd", ...}
+
+The captcha text is K4gRd.
+```
 
 ## Price and free tier
 
