@@ -3,9 +3,9 @@
   "name": "com.solvecha/solvecha",
   "title": "Solvecha",
   "description": "Solve reCAPTCHA image grids, text captchas, GeeTest and FunCAPTCHA for AI agents. Free tier.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "repository": {
-    "url": "https://github.com/Solvecha/solvecha-skills",
+    "url": "https://github.com/Solvecha/solvecha-mcp",
     "source": "github"
   },
   "websiteUrl": "https://solvecha.com/ai-agents?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp-registry",
